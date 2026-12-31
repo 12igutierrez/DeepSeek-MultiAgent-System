@@ -36,7 +36,7 @@ Las instrucciones generales para los agentes están en `AGENTS.md`. Las definici
 1. Clona el repositorio:
 
    ```bash
-   git clone https://github.com/12igutierrerz/DeepSeek-MultiAgent-System.git
+   git clone https://github.com/12igutierrez/DeepSeek-MultiAgent-System.git
    cd DeepSeek-MultiAgent-System
    ```
 
